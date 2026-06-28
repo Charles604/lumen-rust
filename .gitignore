@@ -1,0 +1,12 @@
+# Rust
+/target/
+
+# IDEs
+.idea/
+.vscode/
+
+# Sistema
+.DS_Store
+
+# Logs
+*.log
